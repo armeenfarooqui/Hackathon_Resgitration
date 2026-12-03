@@ -1,5 +1,5 @@
-Name: Armeen farooqui 
-Period: Am 
+#Name: Armeen farooqui 
+#Period: Am 
 
 # Store the workshop names in a tuple
 workshops = ("Game Design", "AI Chatbots", "Robotics")
